@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development moved to **[zidane0000/ai_interview_platform](https://github.com/zidane0000/ai_interview_platform)**, which combines this backend and its counterpart into one monorepo. This repository is kept read-only for history.
+
 # AI Interview Backend
 
 A robust Go backend service for an AI-driven interview platform. Features flexible data storage (memory/PostgreSQL), comprehensive REST API, and AI-powered interview evaluation.
